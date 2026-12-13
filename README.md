@@ -154,5 +154,4 @@
 | [outputs/submission-top10.txt](outputs/submission-top10.txt) | Упакованный результат текущего прогона |
 | [pack_submission.py](pack_submission.py) | Проверка тестовых пар и упаковка топ-10 |
 | [sample_submission.csv](sample_submission.csv) | Шаблон тестовых пар |
-| [packed_sample_submission.csv](packed_sample_submission.csv) | Пример упакованного ответа |
 | `pyproject.toml`, `uv.lock`, `.python-version` | Зависимости и версия Python для `uv sync` |
